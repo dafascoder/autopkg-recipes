@@ -12,8 +12,6 @@
 		<string>Granola</string>
 		<key>DOWNLOAD_URL</key>
 		<string>https://api.granola.ai/v1/download-latest</string>
-		<key>DISABLE_CODE_SIGNATURE_VERIFICATION</key>
-		<false/>
 	</dict>
 	<key>MinimumVersion</key>
 	<string>1.0.0</string>
